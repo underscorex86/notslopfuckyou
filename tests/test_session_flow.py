@@ -74,7 +74,7 @@ class SessionFlowTest(unittest.TestCase):
 
         accepted = service.dispatch(session_id, "ACCEPT_SYSTEM_ACTION")
         self.assertEqual(accepted.state, "RECREATION")
-        self.assertEqual(accepted.message, "That's cool m8.")
+        self.assertEqual(accepted.message, "same.")
         self.assertEqual(accepted.data["recreation"]["module"], "minesweeper")
 
         self.assertEqual(service.dispatch(session_id, "END_RECREATION").state, "IDLE")

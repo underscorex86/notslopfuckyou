@@ -51,7 +51,7 @@ test('accepting the system prompt starts recreation', () => {
 
   const accepted = service.dispatch(sessionId, 'ACCEPT_SYSTEM_ACTION');
   assert.equal(accepted.state, 'RECREATION');
-  assert.equal(accepted.message, "That's cool m8.");
+  assert.equal(accepted.message, "same.");
   assert.equal(accepted.status, 'Have fun');
 });
 

@@ -4,7 +4,7 @@
   "completion.acknowledged": "Nice.",
   "systemPrompt.question": "Do you want to delete {target}?",
   "systemPrompt.declined": "Okay.",
-  "systemPrompt.accepted": "That's cool m8.",
+  "systemPrompt.accepted": "same.",
 
   "action.requestGuidance": "What should I do?",
   "action.markDone": "Done",
