@@ -1,0 +1,7 @@
+{
+  "systemDirectoryPrompt": true,
+  "recreationModule": true,
+  "auditTrail": true,
+  "telemetry": false,
+  "experimentalThirdRecommendation": false
+}

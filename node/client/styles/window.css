@@ -1,0 +1,131 @@
+/* Window chrome, dialogs and the guidance view. */
+
+.window {
+  position: absolute;
+  padding: 3px;
+  background: var(--surface);
+  box-shadow: var(--bevel-raised);
+}
+
+.window__titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 18px;
+  padding: 0 2px 0 3px;
+  background: linear-gradient(90deg, var(--title-start), var(--title-end));
+  color: var(--title-text);
+  font-weight: bold;
+}
+
+.window__title {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.window__controls {
+  display: flex;
+  gap: 2px;
+}
+
+.window__control {
+  width: 16px;
+  height: 14px;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  font-size: 9px;
+  font-weight: bold;
+  line-height: 12px;
+}
+
+.window__control:active:not(:disabled) {
+  padding: 1px 0 0 1px;
+}
+
+.window__body {
+  margin-top: 1px;
+}
+
+.window__statusbar {
+  display: flex;
+  gap: 2px;
+  margin-top: 2px;
+}
+
+.window__status-field {
+  flex: 1;
+  height: 18px;
+  padding: 0 4px;
+  line-height: 18px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: var(--bevel-status);
+}
+
+/* --- guidance view --------------------------------------------------------- */
+
+.guidance {
+  width: 366px;
+}
+
+.message-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 68px;
+  padding: 12px 14px 8px;
+}
+
+.message-row__text {
+  flex: 1;
+  font-size: 12px;
+  line-height: 1.35;
+  user-select: text;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 0 12px 12px;
+}
+
+/* --- icons ----------------------------------------------------------------- */
+
+.icon {
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #000000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #0000c0;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 22px;
+  font-weight: bold;
+  box-shadow: 3px 3px 0 var(--shadow);
+}
+
+.icon--info {
+  font-style: italic;
+}
+
+/* --- modal dialog ---------------------------------------------------------- */
+
+.modal-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 9000;
+}
+
+.dialog {
+  min-width: 280px;
+  max-width: 420px;
+}

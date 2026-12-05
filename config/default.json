@@ -1,0 +1,38 @@
+{
+  "guidance": {
+    "strategies": {
+      "hydration": { "enabled": true, "weight": 0.5 },
+      "selfDirected": { "enabled": true, "weight": 0.5 }
+    }
+  },
+  "ui": {
+    "windowChrome": "auto",
+    "windowTitle": "Untitled",
+    "acknowledgementDelayMs": 1500,
+    "recreationLaunchDelayMs": 1800
+  },
+  "recreation": {
+    "module": "minesweeper",
+    "rows": 9,
+    "cols": 9,
+    "mines": 10,
+    "resultDelayMs": 1500,
+    "winUrl": "https://www.youtube.com/watch?v=O7FIiYsVy3U"
+  },
+  "nodeRuntime": {
+    "host": "127.0.0.1",
+    "port": 9898,
+    "portRetryAttempts": 10,
+    "openWindowOnStart": true,
+    "windowWidth": 660,
+    "windowHeight": 560,
+    "exitWhenWindowCloses": true,
+    "windowCloseGraceMs": 3000,
+    "startupTimeoutMs": 60000,
+    "maxBodyBytes": 16384
+  },
+  "locale": "en",
+  "logging": {
+    "level": "info"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "guidance.hydration": "Drink water.",
+  "guidance.selfDirected": "Go fuck yourself.",
+  "completion.acknowledged": "Nice.",
+  "systemPrompt.question": "Do you want to delete {target}?",
+  "systemPrompt.declined": "Okay.",
+  "systemPrompt.accepted": "That's cool m8.",
+
+  "action.requestGuidance": "What should I do?",
+  "action.markDone": "Done",
+  "action.yes": "Yes",
+  "action.no": "No",
+
+  "idle.message": "Ready.",
+  "status.idle": "Ready",
+  "status.guidanceIssued": "Enjoy",
+  "status.awaitingSystemDecision": "No pressure",
+  "status.recreation": "Have fun",
+
+  "recreation.title": "Minesweeper",
+  "recreation.won": "You win."
+}

@@ -1,0 +1,155 @@
+/*
+ * Base theme for the Node runtime's window.
+ *
+ * Values must match app/ui/theme.py so both runtimes look the same. Unlike
+ * the Python runtime, this one cannot remove the operating system's window
+ * frame, so it presents a small desktop inside the window instead.
+ */
+:root {
+  --desktop: #008080;
+  --surface: #c0c0c0;
+  --text: #000000;
+  --text-disabled: #808080;
+  --title-start: #000080;
+  --title-end: #1084d0;
+  --title-text: #ffffff;
+  --light: #ffffff;
+  --light-soft: #dfdfdf;
+  --shadow: #808080;
+  --shadow-dark: #0a0a0a;
+
+  --bevel-raised:
+    inset -1px -1px var(--shadow-dark),
+    inset 1px 1px var(--light),
+    inset -2px -2px var(--shadow),
+    inset 2px 2px var(--light-soft);
+  --bevel-pressed:
+    inset -1px -1px var(--light),
+    inset 1px 1px var(--shadow-dark),
+    inset -2px -2px var(--light-soft),
+    inset 2px 2px var(--shadow);
+  --bevel-field:
+    inset -1px -1px var(--light),
+    inset 1px 1px var(--shadow),
+    inset -2px -2px var(--light-soft),
+    inset 2px 2px var(--shadow-dark);
+  --bevel-status:
+    inset -1px -1px var(--light),
+    inset 1px 1px var(--shadow);
+
+  --taskbar-height: 28px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--desktop);
+  color: var(--text);
+  font-family: "MS Sans Serif", "Microsoft Sans Serif", Tahoma, Geneva, Arial, sans-serif;
+  font-size: 12px;
+  overflow: hidden;
+  user-select: none;
+  -webkit-font-smoothing: none;
+}
+
+.desktop {
+  position: absolute;
+  inset: 0 0 var(--taskbar-height) 0;
+  overflow: hidden;
+}
+
+/* --- buttons --------------------------------------------------------------- */
+
+.btn {
+  min-width: 75px;
+  min-height: 23px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 0;
+  background: var(--surface);
+  box-shadow: var(--bevel-raised);
+  color: var(--text);
+  font: inherit;
+  cursor: default;
+}
+
+.btn:active:not(:disabled) {
+  box-shadow: var(--bevel-pressed);
+  padding: 1px 11px 0 13px;
+}
+
+.btn:focus-visible {
+  outline: 1px dotted var(--text);
+  outline-offset: -4px;
+}
+
+.btn:disabled {
+  color: var(--text-disabled);
+  text-shadow: 1px 1px var(--light);
+}
+
+.btn--default {
+  box-shadow:
+    inset -2px -2px var(--shadow-dark),
+    inset 1px 1px var(--shadow-dark),
+    inset -3px -3px var(--shadow),
+    inset 2px 2px var(--light);
+}
+
+/* --- taskbar --------------------------------------------------------------- */
+
+.taskbar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--taskbar-height);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px;
+  background: var(--surface);
+  box-shadow: inset 0 1px var(--light-soft), inset 0 2px var(--light);
+}
+
+.taskbar__start {
+  min-width: 54px;
+  height: 22px;
+  padding: 0 6px;
+  font-weight: bold;
+}
+
+.taskbar__tasks {
+  flex: 1;
+  display: flex;
+  gap: 3px;
+  overflow: hidden;
+}
+
+.taskbar__task {
+  width: 150px;
+  height: 22px;
+  padding: 0 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: bold;
+  line-height: 22px;
+  background: var(--surface);
+  box-shadow: var(--bevel-pressed);
+}
+
+.taskbar__clock {
+  height: 22px;
+  padding: 0 10px;
+  line-height: 22px;
+  box-shadow: var(--bevel-status);
+}

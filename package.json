@@ -1,0 +1,18 @@
+{
+  "name": "notslopfuckyou",
+  "version": "1.1.0",
+  "description": "A modular, event-driven personal guidance application with a classic desktop experience.",
+  "private": true,
+  "main": "node/server/index.js",
+  "scripts": {
+    "start": "node node/server/index.js",
+    "start:headless": "node node/server/index.js --no-open",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "AGPL-3.0-or-later",
+  "dependencies": {},
+  "devDependencies": {}
+}
